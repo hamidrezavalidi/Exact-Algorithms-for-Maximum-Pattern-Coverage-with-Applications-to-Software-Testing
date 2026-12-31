@@ -1,0 +1,227 @@
+system,tests,optimum,proof
+apache,1,14706,column solver
+apache,2,29412,column solver
+apache,3,40036,column solver
+apache,4,50238,column solver
+Banking1,1,10,column solver
+Banking1,2,20,column solver
+Banking1,3,30,column solver
+Banking1,4,40,column solver
+Banking1,5,50,column solver
+Banking1,6,60,column solver
+Banking1,7,68,column solver
+Banking1,8,76,column solver
+Banking1,9,85,column solver
+Banking2,1,105,column solver
+Banking2,2,210,column solver
+Banking2,3,289,column solver
+Banking2,4,364,column solver
+Banking2,5,395,column solver
+Banking2,6,429,column solver
+Banking2,7,445,column solver
+Banking2,8,462,column solver
+Banking2,9,471,column solver
+Banking2,10,473,column solver
+bugzilla,1,1326,column solver
+bugzilla,2,2652,column solver
+bugzilla,3,3602,column solver
+bugzilla,4,4536,column solver
+CommProtocol,1,55,column solver
+CommProtocol,2,110,column solver
+CommProtocol,3,153,column solver
+CommProtocol,4,193,column solver
+CommProtocol,5,215,column solver
+CommProtocol,6,230,column solver
+CommProtocol,7,242,column solver
+Concurrency,1,10,column solver
+Concurrency,2,20,column solver
+Concurrency,3,28,column solver
+Concurrency,4,33,column solver
+Concurrency,5,36,column solver
+gcc,1,19701,column solver
+gcc,2,39402,column solver
+gcc,3,53244,column solver
+Healthcare1,1,45,column solver
+Healthcare1,2,90,column solver
+Healthcare1,3,132,column solver
+Healthcare1,4,170,column solver
+Healthcare1,5,199,column solver
+Healthcare1,6,227,column solver
+Healthcare1,7,246,column solver
+Healthcare1,8,266,column solver
+Healthcare1,9,282,column solver
+Healthcare1,10,298,CP-SAT
+Healthcare1,11,310,CP-SAT
+Healthcare1,12,320,CP-SAT
+Healthcare1,13,328,CP-SAT
+Healthcare1,14,333,CP-SAT
+Healthcare1,15,338,CP-SAT
+Healthcare1,16,342,CP-SAT
+Healthcare1,17,345,CP-SAT
+Healthcare1,18,348,CP-SAT
+Healthcare1,19,350,trivial bound
+Healthcare1,20,351,trivial bound
+Healthcare1,21,352,trivial bound
+Healthcare1,22,353,trivial bound
+Healthcare1,23,354,trivial bound
+Healthcare1,24,355,trivial bound
+Healthcare1,25,356,trivial bound
+Healthcare1,26,357,trivial bound
+Healthcare1,27,358,trivial bound
+Healthcare1,28,359,trivial bound
+Healthcare1,29,360,trivial bound
+Healthcare1,30,361,trivial bound
+Healthcare2,1,66,column solver
+Healthcare2,2,132,column solver
+Healthcare2,3,196,column solver
+Healthcare2,4,250,column solver
+Healthcare2,5,294,column solver
+Healthcare2,6,343,column solver
+Healthcare2,7,370,column solver
+Healthcare2,8,400,column solver
+Healthcare2,9,421,column solver
+Healthcare2,10,434,extended column solver
+Healthcare2,11,446,extended column solver
+Healthcare2,12,458,extended column solver
+Healthcare2,13,462,extended column solver
+Healthcare2,14,466,trivial bound
+Healthcare3,1,406,column solver
+Healthcare3,2,812,column solver
+Healthcare3,3,1183,column solver
+Healthcare3,4,1516,column solver
+Healthcare4,1,595,column solver
+Healthcare4,2,1190,column solver
+Healthcare4,3,1763,column solver
+Healthcare4,4,2278,column solver
+NetworkMgmt,1,36,column solver
+NetworkMgmt,2,72,column solver
+NetworkMgmt,3,108,column solver
+NetworkMgmt,4,144,column solver
+NetworkMgmt,5,179,column solver
+NetworkMgmt,6,214,column solver
+NetworkMgmt,7,248,column solver
+NetworkMgmt,8,282,column solver
+NetworkMgmt,9,316,column solver
+ProcessorComm1,1,105,column solver
+ProcessorComm1,2,210,column solver
+ProcessorComm1,3,315,column solver
+ProcessorComm1,4,412,column solver
+ProcessorComm1,5,493,column solver
+ProcessorComm1,6,574,column solver
+ProcessorComm2,1,300,column solver
+ProcessorComm2,2,597,column solver
+ProcessorComm2,3,884,column solver
+ProcessorComm2,4,1113,column solver
+ProcessorComm2,6,1490,column solver
+Services,1,78,column solver
+Services,2,156,column solver
+Services,3,234,column solver
+Services,4,308,column solver
+spins,1,153,column solver
+spins,2,306,column solver
+spins,3,437,column solver
+spins,4,560,column solver
+spins,5,639,column solver
+spins,6,708,column solver
+spins,7,768,column solver
+spins,8,833,column solver
+spins,9,859,column solver
+spins,10,887,extended column solver
+spins,11,905,extended column solver
+spins,12,923,extended column solver
+spins,13,935,extended column solver
+spins,14,946,extended column solver
+spins,15,957,extended column solver
+spins,16,969,extended column solver
+spins,17,974,CP-SAT
+spins,18,977,CP-SAT
+spins,19,979,trivial bound
+spinv,1,1485,column solver
+spinv,2,2964,column solver
+spinv,3,4110,column solver (earlier version)
+Storage1,1,6,column solver
+Storage1,2,12,column solver
+Storage1,3,18,column solver
+Storage1,4,24,column solver
+Storage1,5,29,column solver
+Storage1,6,34,column solver
+Storage1,7,37,column solver
+Storage1,8,40,column solver
+Storage1,9,43,column solver
+Storage2,1,10,column solver
+Storage2,2,20,column solver
+Storage2,3,30,column solver
+Storage2,4,40,column solver
+Storage2,5,50,column solver
+Storage2,6,60,column solver
+Storage2,7,69,column solver
+Storage2,8,78,column solver
+Storage2,9,87,column solver
+Storage3,1,105,column solver
+Storage3,2,210,column solver
+Storage3,3,306,column solver
+Storage3,4,396,column solver
+Storage3,5,469,column solver
+Storage3,6,535,column solver
+Storage3,7,586,column solver
+Storage3,8,641,column solver
+Storage3,9,687,column solver
+Storage4,1,190,column solver
+Storage4,2,380,column solver
+Storage4,3,568,column solver
+Storage4,4,744,column solver
+Storage4,5,910,column solver
+Storage4,6,1077,column solver
+Storage4,7,1210,column solver
+Storage4,8,1344,column solver
+Storage5,1,253,column solver
+Storage5,2,506,column solver
+Storage5,3,756,column solver
+Storage5,4,988,column solver
+Storage5,5,1209,column solver
+Storage5,6,1431,column solver
+SystemMgmt,1,45,column solver
+SystemMgmt,2,90,column solver
+SystemMgmt,3,133,column solver
+SystemMgmt,4,170,column solver
+SystemMgmt,5,200,column solver
+SystemMgmt,6,229,column solver
+SystemMgmt,7,248,column solver
+SystemMgmt,8,264,column solver
+SystemMgmt,9,277,column solver
+SystemMgmt,10,288,CP-SAT
+SystemMgmt,11,297,CP-SAT
+SystemMgmt,12,301,trivial bound
+SystemMgmt,13,304,trivial bound
+SystemMgmt,14,307,trivial bound
+SystemMgmt,15,310,trivial bound
+Telecom,1,45,column solver
+Telecom,2,90,column solver
+Telecom,3,133,column solver
+Telecom,4,175,column solver
+Telecom,5,208,column solver
+Telecom,6,241,column solver
+Telecom,7,268,column solver
+Telecom,8,298,column solver
+Telecom,9,317,column solver
+Telecom,10,339,column solver
+Telecom,11,355,extended column solver
+Telecom,12,372,extended column solver
+Telecom,13,382,extended column solver
+Telecom,14,391,trivial bound
+Telecom,15,398,trivial bound
+Telecom,16,404,trivial bound
+Telecom,17,409,trivial bound
+Telecom,18,414,trivial bound
+Telecom,19,418,trivial bound
+Telecom,20,422,trivial bound
+Telecom,21,425,trivial bound
+Telecom,22,428,trivial bound
+Telecom,23,431,trivial bound
+Telecom,24,434,trivial bound
+Telecom,25,435,trivial bound
+Telecom,26,436,trivial bound
+Telecom,27,437,trivial bound
+Telecom,28,438,trivial bound
+Telecom,29,439,trivial bound
+Telecom,30,440,trivial bound

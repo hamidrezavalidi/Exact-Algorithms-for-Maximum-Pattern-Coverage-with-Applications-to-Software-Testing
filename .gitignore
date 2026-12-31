@@ -1,0 +1,9 @@
+# compiled solvers
+/src/general
+/src/column
+/src/column_extended
+
+# downloaded models and generated files
+/models/
+/out/
+__pycache__/

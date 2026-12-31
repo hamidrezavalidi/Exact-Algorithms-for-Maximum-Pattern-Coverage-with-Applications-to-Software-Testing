@@ -1,0 +1,6 @@
+# Only for the comparisons with other solvers (Python 3.11 or newer). The three solvers and verify.py need no packages.
+gurobipy==14.0.0
+ortools==9.15.6755
+pytoulbar2==1.4.0.3
+numpy
+scipy
